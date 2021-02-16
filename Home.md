@@ -1,3 +1,3 @@
 Welcome to the back-end wiki!
 
-Comienza la practica1
+Comienza la practica 1
